@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flashcard Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <h1>Flashcard Quiz</h1>
+      <div class="top-actions">
+        <button id="themeBtn" class="btn" aria-pressed="false">Dark mode</button>
+        <button id="addBtn" class="btn primary">Add card</button>
+      </div>
+    </header>
+
+    <section id="quiz" aria-live="polite">
+      <p id="counter" class="counter"></p>
+
+      <div id="card" class="card">
+        <p id="cardSide" class="side-label">Question</p>
+        <p id="cardText" class="card-text"></p>
+      </div>
+
+      <button id="showBtn" class="btn show">Show answer</button>
+
+      <div class="nav">
+        <button id="prevBtn" class="btn">Previous</button>
+        <button id="nextBtn" class="btn">Next</button>
+      </div>
+
+      <div class="manage">
+        <button id="editBtn" class="btn link">Edit card</button>
+        <button id="deleteBtn" class="btn link danger">Delete card</button>
+      </div>
+    </section>
+
+    <section id="empty" class="empty" hidden>
+      <p>You have no flashcards yet.</p>
+      <button id="emptyAddBtn" class="btn primary">Add your first card</button>
+    </section>
+    <footer class="footer">
+      <p>Built by <strong>Abdullah Saleem Rana</strong> for Code Alpha</p>
+    </footer>
+  </main>
+
+  <dialog id="dialog">
+    <form id="form" method="dialog">
+      <h2 id="dialogTitle">Add card</h2>
+      <label for="qInput">Question (front)</label>
+      <textarea id="qInput" rows="3" required></textarea>
+      <label for="aInput">Answer (back)</label>
+      <textarea id="aInput" rows="3" required></textarea>
+      <div class="dialog-actions">
+        <button type="button" id="cancelBtn" class="btn">Cancel</button>
+        <button type="submit" class="btn primary">Save card</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="confirmDialog">
+    <h2>Delete this card?</h2>
+    <p>This can't be undone.</p>
+    <div class="dialog-actions">
+      <button id="confirmNo" class="btn">Keep card</button>
+      <button id="confirmYes" class="btn danger-fill">Delete card</button>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
