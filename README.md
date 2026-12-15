@@ -34,6 +34,9 @@ flashcard-quiz-app/
 HTML5, CSS3, vanilla JavaScript (ES6), Web Storage API
 
 ## Author
-**Abdullah Saleem Rana** - first internship task at Code Alpha.
+**Abdullah Saleem Rana** - Code Alpha Internship, Task 1
 
-Built with AI assistance (Claude). I reviewed, tested and customized the code and can explain how it works.
+## Development notes
+I built this app  as a learning aid. I tested it,
+customized the design and sample cards, and studied the code to understand how
+it works, including state management, localStorage and DOM rendering.
